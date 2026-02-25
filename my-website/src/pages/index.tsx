@@ -21,7 +21,7 @@ export default function Home(): JSX.Element {
           <Link to="/docs/CV/NenadPajovic_CV" className={styles.button}>
             Portfolio and CV
           </Link>
-          <a href="mailto:nenadwritesdocs@gmail.com" className={styles.button}>
+          <a href="mailto:nenadwritesdocs@proton.me" className={styles.button}>
             Contact Me
           </a>
         </div>
