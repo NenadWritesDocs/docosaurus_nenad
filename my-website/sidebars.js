@@ -18,6 +18,7 @@ const sidebars = {
         'Portfolio/Onboarding guide for backend developers',
         'Portfolio/Challenge your audience',
         'Portfolio/Release notes',
+        'Portfolio/Procedure_sample',
       ],
     },
     // ← Top-level link item
