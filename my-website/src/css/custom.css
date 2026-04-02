@@ -1,104 +1,85 @@
-/* src/pages/Home.module.css */
+/* src/css/custom.css - Global styles */
 
-/* 1. HERO SECTION */
-.hero {
-  position: center;
-  /* make sure you've placed the image at static/img/pencils.jpg */
-  background-image: url('/img/desk2.jpg');
-  background-size: cover;
-  background-position: center;
-  min-height: 100vh;
+/* ═══════════════════════════════════════════════════════════
+   CSS Variables (Infima defaults + custom overrides)
+   ═══════════════════════════════════════════════════════════ */
+:root {
+  --ifm-color-primary: #1a1a2e;
+  --ifm-color-primary-dark: #14142a;
+  --ifm-color-primary-darker: #101026;
+  --ifm-color-primary-darkest: #0a0a1e;
+  --ifm-color-primary-light: #242438;
+  --ifm-color-primary-lighter: #2e2e42;
+  --ifm-color-primary-lightest: #3a3a52;
+  --ifm-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ifm-code-font-size: 95%;
 }
 
-/* light white wash over the image */
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: rgba(255, 255, 255, 0.4);
-  z-index: 0;
+/* ═══════════════════════════════════════════════════════════
+   Navbar: dark style for homepage, normal for other pages
+   ═══════════════════════════════════════════════════════════ */
+
+/* On homepage: make navbar blend with dark background */
+.homepage-nav .navbar {
+  background: #1a1a2e;
+  box-shadow: none;
 }
 
-/* box your text/buttons */
-.heroContent {
-  padding-top: 8rem;
-  padding-bottom: 4rem;
-  z-index: 1;
+.homepage-nav .navbar__title,
+.homepage-nav .navbar__link {
+  color: #e8e4d8;
+}
+
+.homepage-nav .navbar__link:hover {
+  color: #ffffff;
+}
+
+/* Hide navbar on homepage for cleaner look (optional - remove if you want navbar visible) */
+/* .homepage-nav .navbar { display: none; } */
+
+/* ═══════════════════════════════════════════════════════════
+   Blog & Docs: readable content styling
+   ═══════════════════════════════════════════════════════════ */
+.markdown h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.markdown h2 {
+  margin-top: 2rem;
+}
+
+article {
   max-width: 800px;
-  margin: 0 auto;
-  padding: 2rem 1.5rem;
-  background: rgba(255, 255, 255, 0.85);
-  border-radius: 0.5rem;
-  text-align: center;
 }
 
-/* 2. TYPOGRAPHY */
-.heroTitle {
-  font-size: 3.5rem;       /* bump up for emphasis */
-  font-weight: 700;
-  margin: 0;
-  color: var(--text-color-strong);
+/* Code blocks */
+.prism-code {
+  font-size: 0.9rem;
 }
 
-.heroSubtitle {
-  font-size: 1.75rem;
-  margin-top: 0.5rem;
-  color: var(--text-color-subtle);
+/* Tables */
+table {
+  display: table;
+  width: 100%;
 }
 
-.heroDescription {
-  font-size: 1.125rem;
-  margin: 1.5rem 0;
-  color: var(--text-color-muted);
-  line-height: 1.6;
+th, td {
+  padding: 0.75rem 1rem;
 }
 
-/* 3. BUTTONS */
-.buttonContainer {
-  display: inline-flex;
-  gap: 1rem;
-  margin-top: 1.5rem;
-}
-
-.button {
-  padding: 0.75rem 1.5rem;
-  background: var(--button-bg);
-  color: var(--button-text);
-  border: 1px solid var(--border-color);
-  border-radius: 0.5rem;
-  text-decoration: none;
-  font-weight: 500;
-  transition: background 0.2s ease;
-}
-.button:hover {
-  background: var(--button-hover-bg);
-}
-
-/* 4. FOOTER */
+/* ═══════════════════════════════════════════════════════════
+   Footer (site-wide Docusaurus footer, if enabled)
+   ═══════════════════════════════════════════════════════════ */
 .footer {
-  position: relative;
-  z-index: 1;
-  margin-top: 4rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--border-color);
-  text-align: center;
-  color: var(--text-color);
-  font-size: 0.875rem;
+  background: #1a1a2e;
+  color: #a0a0b0;
 }
 
-.footerLink {
-  margin: 0 0.5rem;
-  color: var(--link-color);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
+.footer a {
+  color: #e8e4d8;
 }
 
-/* 5. ICON SIZING */
-.icon {
-  width: 1.25rem;    /* ~20px */
-  height: 1.25rem;
-  display: inline-block;
-  vertical-align: middle;
+.footer a:hover {
+  color: #ffffff;
 }

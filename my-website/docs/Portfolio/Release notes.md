@@ -23,7 +23,7 @@ Administrators can now set the primary, secondary, and tertiary colors of the us
 **Branding** feature now enables administrators to set the look and feel of the login page in
 accordance with their brand guidelines. Administrators can now add links to their corporate
 website on the login page, as well as links to their social media accounts.
- 
+
 ## Fixed issues
 The following support issues have been fixed in the 22.4 version.
 ### PER-1145, User profile

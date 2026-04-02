@@ -7,7 +7,7 @@ module.exports = {
   organizationName: 'nenadpajovic',
   projectName: 'my-website',
   onBrokenLinks: 'warn',
-  favicon: 'img/kb_solid.svg',
+  favicon: 'img/favicon.svg',
 
   markdown: {
     hooks: {
@@ -44,7 +44,7 @@ module.exports = {
       title: 'Nenad Writes Docs',
       logo: {
         alt: 'Logo',
-        src: 'img/kb_solid.svg',
+        src: 'img/logo.svg',
       },
       items: [
         { to: '/blog', label: 'Blog', position: 'left' },
