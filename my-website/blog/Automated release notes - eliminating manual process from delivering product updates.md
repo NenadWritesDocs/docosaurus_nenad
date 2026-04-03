@@ -5,9 +5,9 @@ date: 2026-04-03
 tags: [automation,AI, work]
 ---
 
-Ask any technical writer and they will tell you that writing release notes is one of the biggest struggles in their work life. Every company takes a different approach — from bullet-style one-sentence updates, to entire booklets of all product changes that happened between two major releases. Personally, I never enjoyed writing them, as the business side of the team always wants to emphasize the "cutting-edgeness" of the new functionality, which quickly turns into marketing copy.
+Ask any technical writer and they will tell you that writing release notes is one of the biggest struggles in their work life. Every company takes a different approach: from bullet-style one-sentence updates, to entire booklets of all product changes that happened between two major releases. Personally, I never enjoyed writing them, as the business side of the team always wants to emphasize the "cutting-edgeness" of the new functionality, which quickly turns into marketing copy.
 
-In my current role, release notes are owned by the product owners, not the documentation team. We use MadCap Flare for writing all our content — a software whose annual subscription fee causes a headache for all managers who have to approve its purchase order, so not everyone has access to it. Before my update, the POs wrote their updates in a Word file and we imported it to Flare through its built-in import function. However, in a biweekly release cycle this proved to be too error-prone, as POs had to use SVN, which caused many conflicts within the file and numerous broken builds on Jenkins. 
+In my current role, release notes are owned by the product owners, not the documentation team. We use MadCap Flare for writing all our content, a software whose annual subscription fee causes a headache for all managers who have to approve its purchase order, so not everyone has access to it. Before my update, the POs wrote their updates in a Word file and we imported it to Flare through its built-in import function. However, in a biweekly release cycle this proved to be too error-prone, as POs had to use SVN, which caused many conflicts within the file and numerous broken builds on Jenkins. 
 
 Like many organizations in the IT industry, mine wasn't immune to the AI wave. I started using GitHub Copilot daily and it became my go-to tool for many tasks. I got the idea to make the release notes process easier for everyone, so I employed Copilot in VS Code to help me implement the following idea:
 
@@ -26,7 +26,7 @@ To give more context: for each biweekly SaaS release, we publish release notes f
                         SVN conflicts        Broken Jenkins builds
 ```
 
-To fix this, I created 6 parent pages in Confluence — one per product — and a set of formatting rules for Product Owners to prevent errors in the pipeline:
+To fix this, I created 6 parent pages in Confluence, one per product, and a set of formatting rules for Product Owners to prevent errors in the pipeline:
 
 - Use h4 headings for Enhancements, Known issues, and Addressed issues
 - Use bold for UI labels
@@ -43,7 +43,7 @@ You also need to create a Personal Access Token (PAT) for Confluence so that the
 
 ### Under the hood
 
-The initial version of the Python script was written with significant help from an AI agent — in my case Claude Sonnet 4.5. My role was to define the requirements, provide scaffolding and instructions, review the output, and make adjustments to the script and configuration file. This kind of human-AI collaboration is exactly what makes AI useful for technical writers: you bring the domain knowledge, the AI handles the implementation details.
+The initial version of the Python script was written with significant help from an AI agent. In my case Claude Sonnet 4.5. My role was to define the requirements, provide scaffolding and instructions, review the output, and make adjustments to the script and configuration file. This kind of human-AI collaboration is exactly what makes AI useful for technical writers: you bring the domain knowledge, the AI handles the implementation details.
 
 The libraries used are all standard Python libraries, with the exception of `requests` (for the Confluence API call) and `python-dotenv` (for loading your `.env` file containing the Personal Access Token).
 
@@ -68,7 +68,7 @@ At a high level, the script does the following:
 
 ## The result
 
-The end product was well received. The amount of work for product owners was reduced to writing or pasting text into a Confluence page — and that's it. No SVN, no Word imports, no broken builds. Once I receive confirmation that all release notes are drafted on Confluence, I execute the script and everything is ready for deployment in less than 10 minutes. 
+The end product was well received. The amount of work for product owners was reduced to writing or pasting text into a Confluence page. And that's it. No SVN, no Word imports, no broken builds. Once I receive confirmation that all release notes are drafted on Confluence, I execute the script and everything is ready for deployment in less than 10 minutes. 
 
 ## Further improvements
 
