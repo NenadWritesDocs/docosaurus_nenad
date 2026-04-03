@@ -1,7 +1,7 @@
 // docusaurus.config.js
 module.exports = {
   title: 'Nenad Writes Docs',
-  tagline: 'Technical writing & docs',
+  tagline: 'Technical writing and random thoughts',
   url: 'https://nenadpajovic.github.io',
   baseUrl: '/',
   organizationName: 'nenadpajovic',
