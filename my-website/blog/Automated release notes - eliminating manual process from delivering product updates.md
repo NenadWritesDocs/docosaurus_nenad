@@ -1,6 +1,6 @@
 ---
 title: "Automated release notes - eliminating manual process from delivering product updates "
-slug: "exploring_custom_writing_instructions"
+slug: "automated-release-notes"
 date: 2026-04-03
 tags: [automation,AI, work]
 ---
