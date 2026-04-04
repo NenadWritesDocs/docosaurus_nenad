@@ -6,6 +6,7 @@ tags: [automation,AI, work]
 ---
 
 Ask any technical writer and they will tell you that writing release notes is one of the biggest struggles in their work life. Every company takes a different approach: from bullet-style one-sentence updates, to entire booklets of all product changes that happened between two major releases. Personally, I never enjoyed writing them, as the business side of the team always wants to emphasize the "cutting-edgeness" of the new functionality, which quickly turns into marketing copy.
+<!--truncate-->
 
 In my current role, release notes are owned by the product owners, not the documentation team. We use MadCap Flare for writing all our content, a software whose annual subscription fee causes a headache for all managers who have to approve its purchase order, so not everyone has access to it. Before my update, the POs wrote their updates in a Word file and we imported it to Flare through its built-in import function. However, in a biweekly release cycle this proved to be too error-prone, as POs had to use SVN, which caused many conflicts within the file and numerous broken builds on Jenkins. 
 
