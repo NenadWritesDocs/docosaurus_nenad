@@ -15,6 +15,7 @@ const sidebars = {
       type: 'category',
       label: 'Portfolio',
       items: [
+        'Portfolio/Freelance-writing',
         'Portfolio/Onboarding guide for backend developers',
         'Portfolio/Challenge your audience',
         'Portfolio/Release notes',
