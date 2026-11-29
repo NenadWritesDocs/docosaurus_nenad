@@ -14,5 +14,15 @@ Below is a selection of articles I’ve written that have been published as blog
 
 I created the following article as freelance work for [Literally](https://www.literally.dev):
 
-- [Technical Writing for Engineers](https://www.literally.dev/resources/technical-writing-for-engineers)
-- [The Evolution of Git Metrics - From Commits to Engineering Intelligence](https://gitdailies.com/articles/evolution-of-git-metrics/)
+<div style={{ display: 'grid', gap: '0.75rem', margin: '1.5rem 0' }}>
+  <a href="https://www.literally.dev/resources/technical-writing-for-engineers" style={{ display: 'block', padding: '1rem 1.25rem', border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '0.5rem', color: 'var(--ifm-link-color)', textDecoration: 'none' }}>
+    <strong>↗ Technical Writing for Engineers</strong>
+    <br />
+    <span style={{ color: 'var(--ifm-color-emphasis-700)', fontSize: '0.9rem' }}>Published by Literally</span>
+  </a>
+  <a href="https://gitdailies.com/articles/evolution-of-git-metrics/" style={{ display: 'block', padding: '1rem 1.25rem', border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '0.5rem', color: 'var(--ifm-link-color)', textDecoration: 'none' }}>
+    <strong>↗ The Evolution of Git Metrics - From Commits to Engineering Intelligence</strong>
+    <br />
+    <span style={{ color: 'var(--ifm-color-emphasis-700)', fontSize: '0.9rem' }}>Published by GitDailies</span>
+  </a>
+</div>
