@@ -84,17 +84,4 @@ export const workSections = [
     summary: 'Articles about software development, documentation, and engineering practices.',
     projects: publishedArticles,
   },
-  {
-    id: 'personal-projects',
-    title: 'Personal projects',
-    summary: 'Documentation tools and experiments I build on my own.',
-    projects: [
-      {
-        title: 'Nenad Writes Docs',
-        description: 'A Docusaurus portfolio and blog that I write in Markdown and maintain in Git.',
-        href: 'https://github.com/NenadWritesDocs/docosaurus_nenad',
-        detail: 'Source repository · Docusaurus, Markdown',
-      },
-    ],
-  },
 ] satisfies {id: string; title: string; summary: string; projects: Project[]}[];
