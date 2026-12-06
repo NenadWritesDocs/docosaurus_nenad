@@ -1,95 +1,35 @@
-// src/pages/index.tsx
 import React from 'react';
+import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
-import styles from './Home.module.css';
-
-const TITLE = 'NENAD WRITES DOCS';
+import ProjectCard from '@site/src/components/ProjectCard';
+import {workSections} from '@site/src/data/portfolio';
 
 export default function Home(): JSX.Element {
   return (
-    <main className={styles.hero}>
-      <div className={styles.keyboard}>
+    <Layout description="Nenad Pajović writes technical documentation, builds tools, and improves how software teams publish content.">
+      <main className="site-content">
+        <header className="home-intro">
+          <p className="page-kicker">Technical writing &amp; documentation engineering</p>
+          <h1>Hi, I’m Nenad.</h1>
+          <p className="page-lead">I write documentation, build tools, and improve the systems behind technical content.</p>
+          <p className="home-intro__summary">
+            I work with software teams on developer guides, docs-as-code migrations, and publishing automation.
+          </p>
+          <div className="page-actions">
+            <Link className="button button--primary" to="/portfolio">Explore my work <span aria-hidden="true">→</span></Link>
+            <Link className="button button--outline button--primary" to="/cv">View CV</Link>
+          </div>
+        </header>
 
-        {/* Row 1: site name as individual letter keys */}
-        <div className={styles.keyRow}>
-          {TITLE.split('').map((char, i) =>
-            char === ' '
-              ? <span key={i} className={styles.keySpacer} />
-              : <span key={i} className={styles.key}>{char}</span>
-          )}
-        </div>
-
-        {/* Row 2: social icon keys + wide action keys */}
-        <div className={styles.keyRow}>
-          <a
-            href="https://github.com/NenadWritesDocs"
-            className={`${styles.key} ${styles.keyAction}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            title="GitHub"
-          >
-            <img
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg"
-              alt="GitHub"
-              className={styles.keyIcon}
-            />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/nenad-pajovi%C4%87-127272159/"
-            className={`${styles.key} ${styles.keyAction}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            title="LinkedIn"
-          >
-            <img
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg"
-              alt="LinkedIn"
-              className={styles.keyIcon}
-            />
-          </a>
-          <Link
-            to="/blog"
-            className={`${styles.key} ${styles.keyAction} ${styles.keyWide}`}
-          >
-            Blog
-          </Link>
-          <Link
-            to="/docs/CV/NenadPajovic_CV"
-            className={`${styles.key} ${styles.keyAction} ${styles.keyWide}`}
-          >
-            Portfolio &amp; CV
-          </Link>
-          <a
-            href="mailto:nenadwritesdocs@proton.me"
-            className={`${styles.key} ${styles.keyAction} ${styles.keyWide}`}
-          >
-            Contact Me
-          </a>
-        </div>
-
-        {/* Description below the keyboard */}
-        <p className={styles.tagline}>
-          I write clean, efficient, user-focused documentation for humans and machines.
-        </p>
-
-      </div>
-
-      {/* Footer */}
-      <footer className={styles.footer}>
-        <span>© Nenad Pajović</span>
-        <span className={styles.footerDivider}>|</span>
-        <span>
-          Powered by{' '}
-          <a
-            href="https://docusaurus.io"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.footerLink}
-          >
-            Docusaurus
-          </a>
-        </span>
-      </footer>
-    </main>
+        <section className="work-section" aria-labelledby="selected-work">
+          <h2 id="selected-work">Selected work</h2>
+          <ul className="project-grid">
+            {workSections.map(({id, title, summary}) => (
+              <ProjectCard key={id} title={title} description={summary} href={`/portfolio#${id}`} />
+            ))}
+          </ul>
+        </section>
+      </main>
+    </Layout>
   );
 }

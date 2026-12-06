@@ -1,39 +1,35 @@
-// docusaurus.config.js
+// @ts-check
+
+/** @type {import('@docusaurus/types').Config} */
 module.exports = {
   title: 'Nenad Writes Docs',
-  tagline: 'Technical writing and random thoughts',
-  url: 'https://nenadpajovic.github.io',
+  tagline: 'Technical writing and documentation engineering',
+  url: 'https://nenadwritesdocs.com',
   baseUrl: '/',
-  organizationName: 'nenadpajovic',
-  projectName: 'my-website',
-  onBrokenLinks: 'warn',
+  organizationName: 'NenadWritesDocs',
+  projectName: 'docosaurus_nenad',
+  onBrokenLinks: 'throw',
   favicon: 'img/favicon.svg',
-
-  markdown: {
-    hooks: {
-      onBrokenMarkdownLinks: 'warn',
-    },
-  },
-
+  stylesheets: [
+    'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@500;600;700&display=swap',
+  ],
   presets: [
     [
       '@docusaurus/preset-classic',
       {
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          // editUrl: 'https://github.com/nenadpajovic/my-website/edit/main/',
+          breadcrumbs: false,
         },
         blog: {
           showReadingTime: true,
-          // editUrl: 'https://github.com/nenadpajovic/my-website/edit/main/blog/',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
       },
     ],
-  ],  // ← Make sure this comma is here!
-
+  ],
   themeConfig: {
     colorMode: {
       defaultMode: 'light',
@@ -42,24 +38,20 @@ module.exports = {
     },
     navbar: {
       title: 'Nenad Writes Docs',
-      logo: {
-        alt: 'Logo',
-        src: 'img/logo.svg',
-      },
       items: [
-        { to: '/blog', label: 'Blog', position: 'left' },
-        {
-          href: 'https://github.com/NenadWritesDocs',
-          label: 'GitHub',
-          position: 'right',
-        },
-        {
-          href: 'https://www.linkedin.com/in/nenad-pajović-127272159/',
-          label: 'LinkedIn',
-          position: 'right',
-        },
+        {to: '/portfolio', label: 'Portfolio', position: 'right'},
+        {to: '/cv', label: 'CV', position: 'right'},
+        {to: '/blog', label: 'Blog', position: 'right'},
+        {href: 'mailto:nenadwritesdocs@proton.me', html: 'Contact', target: '_self', position: 'right'},
       ],
     },
-    // ... any other themeConfig settings ...
+    footer: {
+      style: 'light',
+      links: [
+        {label: 'GitHub', href: 'https://github.com/NenadWritesDocs'},
+        {label: 'LinkedIn', href: 'https://www.linkedin.com/in/nenad-pajovi%C4%87-127272159/'},
+      ],
+      copyright: '© Nenad Pajović · Built with <a href="https://docusaurus.io/">Docusaurus</a>',
+    },
   },
 };

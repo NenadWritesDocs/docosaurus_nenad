@@ -1,14 +1,23 @@
-# Connecting a Gmail account with JesterCrow
+---
+title: Connecting Gmail using OAuth
+sidebar_label: Gmail OAuth integration
+description: An archived integration guide covering a multi-step OAuth setup across two products.
+slug: /Portfolio/Procedure_sample
+pagination_prev: null
+pagination_next: null
+---
+
+import SampleMetadata from '@site/src/components/SampleMetadata';
+
+<SampleMetadata items={{Audience: 'Application administrators', 'Content type': 'Integration guide', Technologies: 'OAuth, Gmail, Google Cloud', Skills: 'Authentication documentation, multi-step procedures'}} />
+
+:::note[Archived writing sample]
+This sample documents JesterCrow 21.1 and the Google Cloud console available at the time. The interface and requirements may have changed since publication.
+:::
+
+I wrote this guide to help administrators complete an integration across two products. The headings follow the order of the setup, from creating the Google Cloud project and consent screen to configuring credentials and connecting the account in JesterCrow.
 
 Using Google APIs, you can connect Google services such as Gmail with JesterCrow. To do this, you must have a valid Google account and use JesterCrow 21.1 or a newer version.
-
-The procedure consists of the following tasks:
-
-- [Connecting a Gmail account with JesterCrow](#connecting-a-gmail-account-with-jestercrow)
-  - [Set up a new project in your Google account](#set-up-a-new-project-in-your-google-account)
-  - [Set up a new consent screen](#set-up-a-new-consent-screen)
-  - [Set up your OAuth client ID](#set-up-your-oauth-client-id)
-  - [Connect your Gmail account with JesterCrow](#connect-your-gmail-account-with-jestercrow)
 
 ## Set up a new project in your Google account
 

@@ -1,0 +1,115 @@
+---
+title: CV
+description: Nenad Pajović’s experience in technical writing, documentation engineering, and automation.
+hide_table_of_contents: true
+wrapperClassName: standalone-page cv-page
+---
+
+import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+<header className="page-intro cv-heading">
+  <div>
+    <h1>Nenad Pajović</h1>
+    <p className="page-lead">Technical Writer &amp; Documentation Engineer</p>
+    <p className="cv-location">Belgrade, Serbia</p>
+  </div>
+  <a className="button button--primary cv-download" href={useBaseUrl('/Nenad_Pajovic_CV.pdf')} download>
+    Download CV <span>(PDF)</span>
+  </a>
+</header>
+
+<div className="cv-content">
+
+## Profile
+
+Technical writer with over eight years of experience documenting software for engineering teams and end users. I build Git-based contribution workflows and publishing pipelines, automate release documentation, and bring a background in English language and literature to developer documentation and content architecture.
+
+## Areas of expertise
+
+<dl className="sample-metadata cv-expertise">
+  <div><dt>Documentation</dt><dd>Developer guides, release notes, onboarding, OpenAPI and Swagger</dd></div>
+  <div><dt>Documentation engineering</dt><dd>Content migration, Git, CI/CD, publishing workflows</dd></div>
+  <div><dt>Automation</dt><dd>Python, PowerShell, Jenkins, GitHub Actions</dd></div>
+  <div><dt>Authoring</dt><dd>AsciiDoc, Markdown, DITA, MadCap Flare, Antora</dd></div>
+</dl>
+
+## Professional experience
+
+### FIS
+
+#### Documentation Infrastructure Engineer {#fis-documentation-infrastructure-engineer}
+
+<p className="cv-date">Aug 2026 – Present</p>
+
+- Own the documentation architecture and publishing pipelines for migrating the library from MadCap Flare to AsciiDoc and Antora in Git.
+- Set up contribution workflows for developers and maintain scripts for recurring documentation tasks. Built a Jenkins job that runs a Python release-diff report.
+
+<p className="cv-related">
+  <Link to="/docs/engineering/documentation-migration">Case study · Docs-as-code migration</Link>
+</p>
+
+#### Technical Writer {#fis-technical-writer}
+
+<p className="cv-date">May 2024 – Aug 2026</p>
+
+- Maintained end-user and developer documentation for quarterly product releases and biweekly SaaS updates.
+- Wrote Python and PowerShell scripts to automate release documentation tasks, including bringing release notes from Confluence into Flare.
+
+<p className="cv-related">
+  <Link to="/docs/engineering/release-notes-automation">Case study · Release notes automation</Link>
+  <Link to="/docs/engineering/flare-task-automation">Case study · Flare pre-release checks</Link>
+  <Link to="/docs/engineering/ai-documentation-review">Case study · AI-assisted reviews</Link>
+</p>
+
+### Think Big Development {#think-big-development}
+
+<p className="cv-date">Technical Writer · Jul 2023 – Mar 2024</p>
+
+- Worked with senior PHP developers on onboarding guides and wrote client-facing and end-user documentation.
+- Documented Azure deployments managed with Terraform alongside DevOps engineers.
+
+<p className="cv-related">
+  <Link to="/docs/technical-writing/onboarding-case-study">Case study · Developer onboarding</Link>
+  <Link to="/docs/Portfolio/Onboarding%20guide%20for%20backend%20developers">Writing sample · Backend developer onboarding</Link>
+</p>
+
+### Earlier experience
+
+<dl className="cv-earlier">
+  <div>
+    <dt>Grid Dynamics <span className="cv-date">Jan 2023 – Jun 2023</span></dt>
+    <dd>Technical Writer. Wrote developer guides and contributed to API documentation in Swagger.</dd>
+  </div>
+  <div>
+    <dt>Xentral <span className="cv-date">Jan 2022 – Dec 2022</span></dt>
+    <dd>Technical Writer. Maintained online help, published release notes, and migrated content from Zendesk to Paligo.</dd>
+  </div>
+  <div>
+    <dt>FIS <span className="cv-date">Apr 2020 – Jan 2022</span></dt>
+    <dd>Technical Writer. Updated online help and developer documentation and supported quarterly releases.</dd>
+  </div>
+  <div>
+    <dt>CallidusCloud / SAP <span className="cv-date">Mar 2019 – Apr 2020</span></dt>
+    <dd>Technical Writer. Wrote online help and release notes in a DITA environment and reviewed UI text.</dd>
+  </div>
+  <div>
+    <dt>eFront <span className="cv-date">Mar 2018 – Apr 2019</span></dt>
+    <dd>Junior Technical Writer. Moved from customer support into technical writing on an agile team.</dd>
+  </div>
+</dl>
+
+## Education and certification
+
+- **English Language and Literature**, University of Belgrade, Faculty of Philology · 2011–2016
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/nenadp-6726/credentials/b60b688915942a3a)
+
+<section className="cv-personal">
+
+## Outside work
+
+I can talk for hours about coffee, cycling, and cooking. I also enjoy photography, maintaining my bikes, and browsing farmers’ markets.
+
+</section>
+
+</div>

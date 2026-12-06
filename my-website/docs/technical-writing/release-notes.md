@@ -1,4 +1,20 @@
-# Release notes
+---
+title: Product release notes
+sidebar_label: Product release notes
+description: A product documentation sample for administrators and support teams preparing for a release.
+slug: /Portfolio/Release notes
+pagination_prev: null
+pagination_next: null
+---
+
+import SampleMetadata from '@site/src/components/SampleMetadata';
+
+I organized this Peregrine release around the questions administrators and support teams need to answer before an update. New features and enhancements explain what users can do, while fixes and known issues make changed behavior and remaining limitations easy to find. Issue IDs connect the published notes to the release’s tracked work.
+
+<SampleMetadata items={{Audience: 'Administrators and support teams', 'Content type': 'Release notes', Skills: 'Release documentation, issue triage, editorial organization'}} />
+
+[See a separate case study on automating release notes](/docs/engineering/release-notes-automation)
+
 The 22.4 release version of Peregrine brings several new features, enhancements, and fixed
 issues.
 ## What’s new

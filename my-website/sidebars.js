@@ -1,28 +1,31 @@
-// sidebars.js
 // @ts-check
 
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
-  tutorialSidebar: [
+  portfolioSidebar: [
+    {type: 'link', label: 'Selected work', href: '/portfolio'},
     {
       type: 'category',
-      label: 'CV',
+      label: 'Documentation engineering',
       items: [
-        'CV/NenadPajovic_CV',  // your MD doc
+        'engineering/documentation-migration',
+        'engineering/release-notes-automation',
+        'engineering/ai-documentation-review',
+        'engineering/flare-task-automation',
       ],
     },
     {
       type: 'category',
-      label: 'Portfolio',
+      label: 'Technical documentation',
       items: [
-        'Portfolio/Freelance-writing',
-        'Portfolio/Onboarding guide for backend developers',
-        'Portfolio/Challenge your audience',
-        'Portfolio/Release notes',
-        'Portfolio/Procedure_sample',
+        'technical-writing/onboarding-case-study',
+        'technical-writing/developer-onboarding',
+        'technical-writing/gamification-tutorial',
+        'technical-writing/oauth-integration',
+        'technical-writing/release-notes',
       ],
     },
-    // ← Top-level link item
+    'published-writing/articles',
   ],
 };
 

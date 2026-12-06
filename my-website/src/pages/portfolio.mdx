@@ -1,0 +1,32 @@
+---
+title: Portfolio
+description: Documentation engineering case studies, technical writing samples, and published articles by Nenad Pajović.
+hide_table_of_contents: true
+wrapperClassName: standalone-page
+---
+
+import Link from '@docusaurus/Link';
+import Heading from '@theme/Heading';
+import ProjectCard from '@site/src/components/ProjectCard';
+import {workSections} from '@site/src/data/portfolio';
+
+<header className="page-intro">
+  <h1>Selected work</h1>
+  <p className="page-lead">
+    A selection of documentation engineering projects, technical writing samples, and published articles from my professional and freelance work.
+  </p>
+</header>
+
+{workSections.map(({id, title, projects}) => (
+  <section className="work-section" key={id} aria-labelledby={id}>
+    <Heading as="h2" id={id}>{title}</Heading>
+    <ul className="project-grid">
+      {projects.map((project) => <ProjectCard key={project.href} {...project} />)}
+    </ul>
+    {id === 'published-writing' && (
+      <p className="section-link">
+        <Link to="/docs/Portfolio/Freelance-writing">About my published writing <span aria-hidden="true">→</span></Link>
+      </p>
+    )}
+  </section>
+))}
