@@ -1,4 +1,5 @@
 ---
+last_updated: 2026-12-06
 title: Product release notes
 sidebar_label: Product release notes
 description: A product documentation sample for administrators and support teams preparing for a release.
@@ -9,19 +10,17 @@ pagination_next: null
 
 import SampleMetadata from '@site/src/components/SampleMetadata';
 
-I organized this Peregrine release around the questions administrators and support teams need to answer before an update. New features and enhancements explain what users can do, while fixes and known issues make changed behavior and remaining limitations easy to find. Issue IDs connect the published notes to the release’s tracked work.
+I wrote these notes for administrators and support teams preparing for a Peregrine update. I grouped the changes into new features, enhancements, fixes, and known issues. I included issue IDs so readers could match the entries to tickets.
 
 <SampleMetadata items={{Audience: 'Administrators and support teams', 'Content type': 'Release notes', Skills: 'Release documentation, issue triage, editorial organization'}} />
 
 [See a separate case study on automating release notes](/docs/engineering/release-notes-automation)
 
-The 22.4 release version of Peregrine brings several new features, enhancements, and fixed
-issues.
+Peregrine 22.4 adds two-factor authentication and language settings and includes the changes and fixes below.
 ## What’s new
 The following section contains information about new features implemented in the 22.4 version.
 ### PER-992, MFA
-We have enhanced the security of the user profile with two-factor authentication. The
-administrator receives a unique one-time password valid for 10 minutes when logging in.
+Peregrine now supports two-factor authentication for administrator sign-in. The one-time password is valid for 10 minutes.
 Administrators can log in using one of the recommended Android or iOS authentication apps, available on the system requirements page.
 ### PER-814, Multiple language support
 Administrators can now set a default language for users, based on their geographical location.

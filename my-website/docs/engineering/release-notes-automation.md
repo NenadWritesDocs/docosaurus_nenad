@@ -24,7 +24,7 @@ I set up a Confluence page for each of the six products and documented the forma
 
 ## Technical challenges
 
-The script needed to connect the right Confluence page to the right product and preserve meaningful formatting during conversion. Two manual steps remained after the initial rollout. I added a PowerShell script to distribute the shared release version across the product projects and a Python script to move previous notes into the archive.
+The script maps each Confluence page to a Flare project and keeps the headings and bold UI labels when it converts the text. Two manual steps remained after the initial rollout. I added a PowerShell script to distribute the shared release version across the product projects and a Python script to move previous notes into the archive.
 
 ## Results
 
@@ -32,6 +32,6 @@ Product owners can prepare their updates in Confluence. After they confirm the d
 
 ## What I learned
 
-A short authoring template gives product owners clear expectations and makes the conversion easier to maintain. Keeping the readiness check with the writer preserves a point where someone confirms the content is ready to publish.
+The template gives product owners a set of headings and tells them what to enter when there are no updates. The script expects that structure, and I run it after the product owners confirm their drafts are ready.
 
 [Read the original article](/blog/automated-release-notes) · [Related CV role](/cv#fis-technical-writer)

@@ -11,7 +11,7 @@ hide_table_of_contents: true
 import ProjectCard from '@site/src/components/ProjectCard';
 import {publishedArticles} from '@site/src/data/portfolio';
 
-My published articles explore how software teams write about their work and how they use data to understand it. I write for engineers, technical writers, and readers who want practical explanations of software development.
+I write for engineers and technical writers. These articles cover writing documentation and using Git data to understand how software teams work.
 
 <ul className="project-grid">
   {publishedArticles.map((article) => <ProjectCard key={article.href} {...article} />)}

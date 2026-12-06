@@ -1,4 +1,5 @@
 ---
+last_updated: 2026-12-06
 title: "Exploring custom writing instructions for GitHub Copilot"
 slug: "exploring_custom_writing_instructions"
 date: 2025-07-12
@@ -7,8 +8,8 @@ tags: [automation,AI, work]
 
 # Custom writing instructions for GitHub Copilot
 
-For the past couple of months I've been using VS Code as my documentation writing tool. I've enjoyed it for many different reasons, not only the amazing custom themes.
-Since I also have GitHub Copilot license, I've decided to put it into use when writing documentation. I find it super useful for ensuring the html syntax is correct.
+For the past couple of months I've been using VS Code as my documentation writing tool. I like being able to make the editor my own with themes.
+I had a GitHub Copilot license, so I tried using it to check HTML syntax in my documentation.
 <!--truncate-->
 
 The most recent feature I tested is the custom instructions. The custom instructions is a file that you reference when writing a prompt and ensuring the GitHub Copilot has precise instructions. In my use case I created a simple markdown file containing rules mostly based on *Microsoft Style Guide*.

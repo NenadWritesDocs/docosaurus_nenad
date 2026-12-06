@@ -3,7 +3,7 @@ import type {Project} from '@site/src/components/ProjectCard';
 export const publishedArticles: Project[] = [
   {
     title: 'Technical Writing for Engineers',
-    description: 'A practical introduction to writing technical documentation for software engineers who document the systems they build.',
+    description: 'An introduction to writing documentation for engineers who build and maintain software.',
     href: 'https://www.literally.dev/resources/technical-writing-for-engineers',
     detail: 'Literally · Engineers and developer advocates',
   },
@@ -34,12 +34,6 @@ export const workSections = [
         detail: 'Case study · Python, PowerShell, MadCap Flare',
       },
       {
-        title: 'AI-assisted documentation reviews',
-        description: 'Testing how GitHub Copilot can flag departures from a style guide for a writer to review.',
-        href: '/docs/engineering/ai-documentation-review',
-        detail: 'Case study · GitHub Copilot, style guides',
-      },
-      {
         title: 'Automating pre-release checks in MadCap Flare',
         description: 'Using Python to check whether internal comments and questions are excluded from publication.',
         href: '/docs/engineering/flare-task-automation',
@@ -56,7 +50,7 @@ export const workSections = [
         title: 'Designing a developer onboarding guide',
         description: 'Working with senior PHP developers to turn environment setup into a guide for new team members.',
         href: '/docs/technical-writing/onboarding-case-study',
-        detail: 'Case study · SME collaboration, prerequisites',
+        detail: 'Case study · PHP setup, prerequisites',
       },
       {
         title: 'Backend developer onboarding',

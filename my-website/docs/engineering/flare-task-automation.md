@@ -2,7 +2,7 @@
 last_updated: 2026-12-06
 title: Automating pre-release checks in MadCap Flare
 sidebar_label: Flare pre-release checks
-description: A Python reporting script surfaces the publishing conditions developers and writers need to check at release time.
+description: A Python script lists the publishing conditions for each MadCap Flare target before release.
 pagination_prev: null
 pagination_next: null
 hide_table_of_contents: true
@@ -22,14 +22,14 @@ I used Python to read each Flare target’s XML and extract its conditional tag 
 
 ## Technical challenges
 
-The report must show which target each expression belongs to. Missing expressions also need to be visible because a blank or unexpected setting is one of the cases a writer should investigate before publishing.
+Each row pairs a target name with its conditional tag expression. A missing expression needs its own entry so the writer knows which target to check.
 
 ## Results
 
-I run the report during release preparation to review publishing conditions. It makes the settings visible in one place while leaving any changes to the targets with the writer.
+Before a release I read the CSV to see which targets exclude internal comments and questions. I open Flare if a setting needs to change.
 
 ## What I learned
 
-Read-only reporting was a practical first step. It removed the need to navigate the authoring interface for each check and gave me a record of the settings at release time.
+I kept the script read-only so I could review the settings before deciding whether to change them. The date in the filename records which settings I checked for a release.
 
 [Read the original article](/blog/python-script-madcap-flare) · [Related CV role](/cv#fis-technical-writer)

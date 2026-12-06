@@ -6,12 +6,12 @@ import {workSections} from '@site/src/data/portfolio';
 
 export default function Home(): JSX.Element {
   return (
-    <Layout description="Nenad Pajović writes technical documentation, builds tools, and improves how software teams publish content.">
+    <Layout description="Nenad Pajović writes technical documentation and builds tools for software teams that publish it.">
       <main className="site-content">
         <header className="home-intro">
           <p className="page-kicker">Technical writing &amp; documentation engineering</p>
           <h1>Hi, I’m Nenad.</h1>
-          <p className="page-lead">I write documentation, build tools, and improve the systems behind technical content.</p>
+          <p className="page-lead">I write documentation and build the tools teams use to publish it.</p>
           <p className="home-intro__summary">
             I work with software teams on developer guides, docs-as-code migrations, and publishing automation.
           </p>

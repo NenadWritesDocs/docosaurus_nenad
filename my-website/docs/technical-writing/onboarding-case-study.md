@@ -2,7 +2,7 @@
 last_updated: 2026-12-06
 title: Designing a developer onboarding guide
 sidebar_label: Developer onboarding case study
-description: Turning a multi-step PHP development environment setup into a guide new hires can use.
+description: How I worked with PHP developers to document access, configuration, and first launch.
 pagination_prev: null
 pagination_next: null
 hide_table_of_contents: true
@@ -22,14 +22,14 @@ I worked with senior PHP developers to document the setup. The guide puts reposi
 
 ## Editorial decisions
 
-The reader needs enough detail to complete each step and recognize the expected state. For example, I included the names of template files and showed where to put local overrides. The guide ends with the application’s local address and the next step of initializing the database. The portfolio version uses placeholders for environment-specific values.
+I named the template files and showed where to put local overrides so readers could identify the file to edit in each step. The guide ends with the application’s local address and the next step of initializing the database. The portfolio version uses placeholders for environment-specific values.
 
 ## Results
 
-The guide gave the team a single reference covering prerequisites through first launch. The sample shows how collaboration with engineers informed a procedure that a new hire could follow in order.
+New developers could use one guide for repository access, configuration, and the first local launch.
 
 ## What I learned
 
-Access and configuration belong in the prerequisites wherever possible. A reader who knows what to request before setup can use the rest of the guide to work through the steps independently.
+I’d list access requests at the start again. That gives new developers time to contact DevOps before they reach a step that needs the repositories.
 
 [Read the onboarding guide](developer-onboarding.md) · [Related CV role](/cv#think-big-development)

@@ -21,20 +21,20 @@ Our documentation lived in MadCap Flare. We wanted developers to help maintain i
 
 I started with a proof of concept to see what a Git-based contribution and publishing workflow could support. AsciiDoc and Antora became the target architecture. The migration work covers file conversion, Git repository structure, and a publishing pipeline that developers can contribute to through the same review process they use for code.
 
-<WorkflowDiagram caption="Simplified target publishing workflow" steps={['MadCap Flare source', 'Convert and review AsciiDoc', 'Merge changes in Git', 'Build and publish with Antora']} />
+<WorkflowDiagram caption="Publishing workflow in Git and Antora" steps={['MadCap Flare source', 'Convert and review AsciiDoc', 'Merge changes in Git', 'Build and publish with Antora']} />
 
 ## Technical challenges
 
-The format conversion is one part of the job. A Flare variable can represent a value used throughout the library. A condition determines where content can appear. A snippet keeps common text in one place. Preserving those behaviors means looking beyond the appearance of any single converted page.
+The migration needs to preserve how Flare handles variables, conditions, and snippets. Variables provide values used across the library, conditions control which outputs include a passage, and snippets store text that multiple pages share.
 
-For example, a converted topic can render correctly for one audience and still include text intended for an internal build. Each publishing configuration needs to be checked against the intended audience, with reusable content and links checked in context.
+For example, a converted topic can render correctly for one audience and still include text intended for an internal build. For each output, the checks cover which passages appear and whether shared content and links resolve.
 
 ## What changed
 
-The proof of concept led to migration work with AsciiDoc and Antora in Git. In my infrastructure role I own the architecture and publishing pipelines and maintain supporting automation. The target workflow gives developers a way to review and contribute changes through Git.
+The proof of concept led to migration work with AsciiDoc and Antora in Git. I maintain the repository structure, publishing pipelines, and scripts for the migration. The target workflow gives developers a way to review and contribute changes through Git.
 
 ## What I learned
 
-A useful conversion test should include a topic with shared content and more than one output variant. Those examples expose decisions about reuse and audience that a folder of straightforward pages can hide.
+I’d start a conversion test with a topic that uses a snippet and appears in both public and internal builds. That lets me check whether the shared text still resolves and whether each build includes the intended passages.
 
-[Background on the migration](/blog/doc-ops) · [Related CV role](/cv#fis-documentation-infrastructure-engineer)
+[Related CV role](/cv#fis-documentation-infrastructure-engineer)

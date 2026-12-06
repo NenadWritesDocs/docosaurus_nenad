@@ -10,7 +10,6 @@ const sidebars = {
       items: [
         'engineering/documentation-migration',
         'engineering/release-notes-automation',
-        'engineering/ai-documentation-review',
         'engineering/flare-task-automation',
       ],
     },
